@@ -117,7 +117,7 @@ export const query = graphql`
   query HomeInfoQuery {
     headshot: file(relativePath: { eq: "images/headshot.png" }) {
       childImageSharp {
-        gatsbyImageData(width: 280, placeholder: BLURRED, layout: CONSTRAINED)
+        gatsbyImageData(width: 320, placeholder: BLURRED, layout: CONSTRAINED, quality: 90)
       }
     }
     home: allMarkdownRemark(filter: { frontmatter: { title: { eq: "home" } } }) {
