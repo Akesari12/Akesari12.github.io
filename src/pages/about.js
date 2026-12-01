@@ -33,12 +33,12 @@ const education = [
 
 const positions = [
   { period: "Present", title: "Associate Professor", org: "Fordham Law School" },
-  { period: "2022–2024", title: "Postdoctoral Research Fellow", org: "NYU Information Law Institute" },
-  { period: "2023", title: "Visiting Postdoc", org: "ETH Zurich, Center for Law and Economics" },
-  { period: "2020–2022", title: "Postdoctoral Fellow", org: "UC Berkeley Social Science Data Lab (D-Lab)" },
-  { period: "2018", title: "Technology Policy Intern", org: "GitHub" },
+  { period: "2021–2023", title: "Postdoctoral Research Fellow", org: "NYU Information Law Institute" },
+  { period: "2021", title: "Visiting Postdoc", org: "ETH Zurich, Center for Law and Economics" },
+  { period: "2020–2021", title: "Postdoctoral Fellow", org: "UC Berkeley Social Science Data Lab (D-Lab)" },
+  { period: "2019", title: "Technology Policy Intern", org: "GitHub" },
+  { period: "2018", title: "Data Science for Social Good Fellow", org: "University of Chicago" },
   { period: "2017", title: "Google Policy Fellow", org: "Engine" },
-  { period: "2016", title: "Data Science for Social Good Fellow", org: "University of Chicago" },
 ]
 
 export default function About({ data }) {
